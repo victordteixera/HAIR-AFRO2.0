@@ -1,0 +1,429 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAIR AFRO | Salão de Beleza Afro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--gold:#D4AF37;
+--gold-light:#F7D774;
+--dark:#0a0a0a;
+--card:#171717;
+--white:#fff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--dark);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:2rem;
+font-weight:800;
+background:linear-gradient(45deg,var(--gold),var(--gold-light));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:850px;
+}
+
+.hero h1{
+font-size:5rem;
+margin-bottom:20px;
+color:var(--gold);
+}
+
+.hero p{
+font-size:1.3rem;
+margin-bottom:35px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+padding:18px 40px;
+border-radius:50px;
+background:linear-gradient(45deg,var(--gold),var(--gold-light));
+color:black;
+font-weight:700;
+text-decoration:none;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+section{
+padding:100px 8%;
+}
+
+.titulo{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+color:var(--gold);
+}
+
+.sobre{
+text-align:center;
+max-width:900px;
+margin:auto;
+font-size:1.1rem;
+line-height:1.8;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+border:1px solid rgba(212,175,55,.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.card h3{
+margin-bottom:15px;
+color:var(--gold);
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.numeros{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.numero{
+padding:30px;
+background:var(--card);
+border-radius:20px;
+}
+
+.numero h2{
+color:var(--gold);
+font-size:3rem;
+}
+
+.depoimentos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.depoimento{
+background:var(--card);
+padding:25px;
+border-radius:20px;
+}
+
+.formulario{
+max-width:700px;
+margin:auto;
+}
+
+.formulario input,
+.formulario textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+border-radius:12px;
+background:#202020;
+color:white;
+}
+
+.formulario button{
+width:100%;
+padding:18px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,var(--gold),var(--gold-light));
+font-weight:700;
+cursor:pointer;
+}
+
+footer{
+background:#000;
+padding:40px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px rgba(37,211,102,.5);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">HAIR AFRO</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#servicos">Serviços</a>
+<a href="#galeria">Galeria</a>
+<a href="#clientes">Clientes</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>HAIR AFRO</h1>
+
+<p>
+Especialistas em cabelos afro, tranças, tratamentos e transformação capilar.
+Realçando sua beleza natural com estilo, cuidado e profissionalismo.
+</p>
+
+<a href="#contato" class="btn">Agendar Horário</a>
+</div>
+</section>
+
+<section id="sobre">
+<h2 class="titulo">Sobre Nós</h2>
+
+<div class="sobre">
+Na HAIR AFRO valorizamos a identidade e a beleza dos cabelos afro.
+Nossa equipe é especializada em tranças, penteados, cortes e tratamentos
+capilares, oferecendo atendimento personalizado e resultados incríveis.
+</div>
+</section>
+
+<section>
+<h2 class="titulo">Nossos Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>✨ Tranças</h3>
+<p>Box Braids, Nagô, Twist, Fulani e estilos personalizados.</p>
+</div>
+
+<div class="card">
+<h3>💇 Cortes</h3>
+<p>Cortes modernos para cabelos crespos e cacheados.</p>
+</div>
+
+<div class="card">
+<h3>💆 Tratamentos</h3>
+<p>Hidratação, nutrição e reconstrução capilar.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Coloração</h3>
+<p>Coloração profissional e técnicas modernas.</p>
+</div>
+
+</div>
+</section>
+
+<section id="galeria">
+<h2 class="titulo">Galeria</h2>
+
+<div class="galeria">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330">
+</div>
+</section>
+
+<section>
+<h2 class="titulo">Nossos Números</h2>
+
+<div class="numeros">
+
+<div class="numero">
+<h2>2500+</h2>
+<p>Clientes Atendidas</p>
+</div>
+
+<div class="numero">
+<h2>5000+</h2>
+<p>Penteados Realizados</p>
+</div>
+
+<div class="numero">
+<h2>4.9★</h2>
+<p>Avaliação Média</p>
+</div>
+
+</div>
+</section>
+
+<section id="clientes">
+<h2 class="titulo">Depoimentos</h2>
+
+<div class="depoimentos">
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>Atendimento maravilhoso e resultado impecável.</p>
+<strong>Ana Silva</strong>
+</div>
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>As tranças ficaram perfeitas. Voltarei sempre.</p>
+<strong>Juliana Souza</strong>
+</div>
+
+<div class="depoimento">
+⭐⭐⭐⭐⭐
+<p>Ambiente lindo e profissionais excelentes.</p>
+<strong>Camila Santos</strong>
+</div>
+
+</div>
+</section>
+
+<section id="contato">
+<h2 class="titulo">Agendamento</h2>
+
+<form class="formulario">
+
+<input type="text" placeholder="Seu Nome">
+
+<input type="tel" placeholder="Telefone">
+
+<textarea rows="5" placeholder="Qual serviço você deseja?"></textarea>
+
+<button type="submit">
+Solicitar Agendamento
+</button>
+
+</form>
+</section>
+
+<footer>
+<h3>HAIR AFRO</h3>
+<br>
+<p>Beleza • Estilo • Autoestima</p>
+<br>
+<p>📞 (51) 99834-7511</p>
+<p>📍 deputado nelson marqusan bairro fortaleza n°11</p>
+<p>📸 @hairafro</p>
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/5551999999999"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
+```
